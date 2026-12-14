@@ -1,0 +1,18 @@
+# Variables de entorno reales y secretos
+.env
+*.env
+!.env.example
+*.key
+*.pem
+*.crt
+
+# Respaldos y archivos temporales
+*.sql
+*.bak
+*.log
+backups/
+
+# Archivos del sistema y editor
+Thumbs.db
+.DS_Store
+.vscode/
